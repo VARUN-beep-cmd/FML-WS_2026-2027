@@ -1,1 +1,1 @@
-# FML-WS_2026-2027
+# Fundamentals of Machine Learning RWTH Aachen Winter Semester 2026/2027
